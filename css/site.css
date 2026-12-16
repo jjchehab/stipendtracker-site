@@ -460,3 +460,29 @@ main { overflow-x: clip; }
   .fr-sp { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .fr-item { transition: opacity .2s; filter: none; transform: none; } .fr-dot { transition: none; } }
+
+/* ---- privacy policy page ---- */
+html[lang="es"] .pol-en, html:not([lang="es"]) .pol-es { display: none; }
+.policy { max-width: 820px; margin: 0 auto; overflow-wrap: anywhere; }
+.policy h3 { font-size: 24px; font-weight: 800; margin: 44px 0 12px; scroll-margin-top: 90px; }
+.policy h4 { font-size: 19px; font-weight: 800; margin: 32px 0 10px; scroll-margin-top: 90px; }
+.policy p { color: var(--muted); font-size: 16.5px; margin: 0 0 14px; }
+.policy p strong, .policy li strong { color: var(--ink); }
+.policy ul { margin: 0 0 18px; padding-left: 22px; color: var(--muted); font-size: 16.5px; }
+.policy li { margin: 0 0 8px; padding-left: 4px; }
+.policy li p { margin: 0; }
+.policy a { color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.policy table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 8px 0 22px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; font-size: 15.5px; }
+.policy th { background: var(--soft); color: var(--ink); text-align: left; font-weight: 800; padding: 12px 16px; }
+.policy td { color: var(--muted); padding: 12px 16px; border-top: 1px solid var(--line); vertical-align: top; }
+.policy td:first-child { color: var(--ink); font-weight: 700; }
+@media (max-width: 700px) {
+  .policy h3 { font-size: 21px; margin-top: 36px; }
+  .policy table, .policy tbody, .policy tr, .policy td { display: block; width: 100%; }
+  .policy table { border: 0; background: none; }
+  .policy thead { display: none; }
+  .policy tr { border: 1px solid var(--line); border-radius: 14px; margin-bottom: 12px; overflow: hidden; background: #fff; }
+  .policy td { border-top: 0; padding: 8px 14px; }
+  .policy td:first-child { background: var(--soft); padding: 10px 14px; }
+  .policy td:not(:first-child)::before { content: attr(data-label); display: block; font-size: 11.5px; letter-spacing: 1px; text-transform: uppercase; font-weight: 800; color: var(--ink); opacity: .6; margin-bottom: 2px; }
+}

@@ -75,7 +75,7 @@
       'cta.how': 'See how it works',
 
       'foot.explore': 'Explore', 'foot.get': 'Get the app', 'foot.web': 'Web app',
-      'foot.win': 'Install on your device', 'foot.email': 'Email us',
+      'foot.win': 'Install on your device', 'foot.email': 'Email us', 'foot.privacy': 'Privacy Policy',
       'foot.fine': 'Made by JJ Chehab. StipendTracker is an independent project and is not affiliated with any bank. Bank names, like Santander, are mentioned only to say which statements the import understands.'
     },
     es: {
@@ -146,7 +146,7 @@
       'cta.how': 'Mira cómo funciona',
 
       'foot.explore': 'Explorar', 'foot.get': 'Obtener la app', 'foot.web': 'App web',
-      'foot.win': 'Instalar en tu dispositivo', 'foot.email': 'Escríbenos',
+      'foot.win': 'Instalar en tu dispositivo', 'foot.email': 'Escríbenos', 'foot.privacy': 'Política de privacidad',
       'foot.fine': 'Creado por JJ Chehab. StipendTracker es un proyecto independiente y no está afiliado a ningún banco. Los nombres de bancos, como Santander, se mencionan solo para indicar qué extractos entiende la importación.'
     }
   };
@@ -170,6 +170,11 @@
     });
     document.querySelectorAll('.lang button').forEach(function (b) {
       b.classList.toggle('on', b.getAttribute('data-lang') === lang);
+    });
+    // Pages with one text per language (the privacy policy): only the shown language carries the anchor ids.
+    document.querySelectorAll('[data-id]').forEach(function (el) {
+      var inEs = !!el.closest('.pol-es');
+      if ((lang === 'es') === inEs) el.id = el.getAttribute('data-id'); else el.removeAttribute('id');
     });
   }
 
@@ -233,4 +238,9 @@
   }
 
   apply();
+  // Pages with one text per language: the ids exist only after apply(), so go to a linked section now.
+  if (window.location.hash && document.querySelector('[data-id]')) {
+    var target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    if (target) target.scrollIntoView({ behavior: 'instant' });
+  }
 })();
