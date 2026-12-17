@@ -75,7 +75,7 @@
       'cta.how': 'See how it works',
 
       'foot.explore': 'Explore', 'foot.get': 'Get the app', 'foot.web': 'Web app',
-      'foot.win': 'Install on your device', 'foot.email': 'Email us', 'foot.privacy': 'Privacy Policy',
+      'foot.win': 'Install on your device', 'foot.email': 'Email us', 'foot.privacy': 'Privacy Policy', 'foot.terms': 'Terms of Service',
       'foot.fine': 'Made by JJ Chehab. StipendTracker is an independent project and is not affiliated with any bank. Bank names, like Santander, are mentioned only to say which statements the import understands.'
     },
     es: {
@@ -146,7 +146,7 @@
       'cta.how': 'Mira cómo funciona',
 
       'foot.explore': 'Explorar', 'foot.get': 'Obtener la app', 'foot.web': 'App web',
-      'foot.win': 'Instalar en tu dispositivo', 'foot.email': 'Escríbenos', 'foot.privacy': 'Política de privacidad',
+      'foot.win': 'Instalar en tu dispositivo', 'foot.email': 'Escríbenos', 'foot.privacy': 'Política de privacidad', 'foot.terms': 'Términos del Servicio',
       'foot.fine': 'Creado por JJ Chehab. StipendTracker es un proyecto independiente y no está afiliado a ningún banco. Los nombres de bancos, como Santander, se mencionan solo para indicar qué extractos entiende la importación.'
     }
   };
